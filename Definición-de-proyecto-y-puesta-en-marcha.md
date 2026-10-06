@@ -9,3 +9,4 @@ La universidad de Extremadura ha contratado a InforEX con el objetivo de renovar
 Por lo tanto, el proyecto se centrará en realizar un "lavado de cara" a la página actual, renovando el sistema de navegación y búsqueda, y facilitando algunos procedimientos como el de solicitud de becas y matriculaciones. 
 
 ## Definición del equipo de trabajo
+
