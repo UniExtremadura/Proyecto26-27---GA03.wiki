@@ -17,3 +17,15 @@ Por lo tanto, el proyecto se centrará en realizar un "lavado de cara" a la pág
 | **DevOps / QA** | Pablo Márquez Hernández | 35 €/hora | Rol especializado en automatización y control de calidad. Su coste se justifica por el ahorro económico de detectar errores en fases tempranas. |
 | **Developer** | Francisco Javier Borox González | 30 €/hora | Fuerza base de desarrollo. Dedicación intensiva a la escritura de código apoyándose en las directrices técnicas. |
 
+## Team charter.
+
+Se han llegado a los siguientes acuerdos y decisiones en cuanto a la comunicación del grupo:
+* Canal de comunicación síncrona: Reuniones presenciales y llamadas grupales de Discord.
+* Canal de comunicación asíncrona: WhatsApp para la comunicación diaria entre integrantes del proyecto, con respuesta en menos de 24h, y Outlook para comunicaciones con agentes externos al grupo de desarrollo.
+* Frecuencia y duración de reuniones: Una reunión a la semana de 9:30 a 11:30, pudiendo planear reuniones adicionales si fueran necesarias.
+* Disponibilidad y procedimiento de ausencias: Cualquier ausencia debe ser justificada con un mínimo de 12 horas de antelación. Si un integrante no se comunicase con el resto del grupo en un lapso de 72 horas, se procederá a comunicarlo al profesor encargado. Si se volviera a repetir sin justificación, se expulsaría a dicha persona del grupo.
+* Forma de tomar decisiones: Se plantearan las ideas al resto de integrantes y se tomará una decisión en consenso.
+* Gestión de conflictos: Se priorizará aquello que la mayoría de integrantes consideren importante, pero las opiniones de los integrantes con más experiencia tendrán más peso que la de los integrantes con menos experiencia.
+* Acuerdos de calidad: Una vez terminado el trabajo de una persona, esta lo presentará al resto de integrantes para comprobar su calidad.
+* Señales de alerta y actuación asociada: 
+
