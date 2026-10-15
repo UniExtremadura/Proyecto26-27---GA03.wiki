@@ -27,5 +27,5 @@ Se han llegado a los siguientes acuerdos y decisiones en cuanto a la comunicaci�
 * Forma de tomar decisiones: Se plantearan las ideas al resto de integrantes y se tomará una decisión en consenso.
 * Gestión de conflictos: Se priorizará aquello que la mayoría de integrantes consideren importante, pero las opiniones de los integrantes con más experiencia tendrán más peso que la de los integrantes con menos experiencia.
 * Acuerdos de calidad: Una vez terminado el trabajo de una persona, esta lo presentará al resto de integrantes para comprobar su calidad.
-* Señales de alerta y actuación asociada: 
+* Señales de alerta y actuación asociada: En caso de que uno de los integrantes no pueda avanzar en su trabajo, y esto perjudique el avance de otro integrante, se avisará al grupo en un periodo de 24 horas para planificar una reunión en la que se solucionará el problema.
 
