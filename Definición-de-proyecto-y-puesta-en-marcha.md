@@ -59,7 +59,7 @@ Se han llegado a los siguientes acuerdos y decisiones en cuanto a la comunicaci�
 | Épica | Nombre | US | h-p (est.) | Rango (h-p) | Descripción | Historias |
 |---|---|:---:|:---:|:---:|---|---|
 | `EP-01` | Simplificación de trámites | 4 | 19 | 14–24 | Digitalización de los trámites académicos clave (matrícula, desmatriculación, becas con seguimiento de estado y descarga de documentos oficiales) en un flujo online guiado. | HU-01 a HU-04 |
-| `EP-02` | Facilitación de navegación | 4 | 3,5 | 0–6 | Navegación clara con menús, migas de pan y buscador global, más acceso a la información de asignaturas, eventos y servicio CAUX. | HU-05 a HU-08 |
+| `EP-02` | Facilitación de navegación | 4 | 3,5 | 0–6 | Navegación clara con menús, buscador global, más acceso a la información de asignaturas, eventos y servicio CAUX. | HU-05 a HU-08 |
 | `EP-03` | Mejora de accesibilidad | 1 | 2 | 1–3 | Cumplimiento de WCAG 2.1 AA en los formularios críticos, empezando por una solicitud ERASMUS accesible con seguimiento de fases. | HU-09 |
 | `EP-04` | Cambio de diseño | 4 | 15,5 | 11–20 | Nueva guía de estilo y rediseño estético, directorio de perfiles y apps de escritorio y móvil. | HU-10 a HU-13 |
 | `EP-05` | Mejora de administración técnica | 4 | 32 (mín.) | 32+ | Base técnica estable: autoguardado ante fallos, BD robusta con backups, alta disponibilidad (≥99,5 %) e integración con Outlook. | HU-14 a HU-17 |
