@@ -73,5 +73,35 @@ Con esto podemos calcular la capacidad y el esfuerzo que se dispone y necesita e
 
 Esto significa que se dispone de alrededor de 205,5h para gestionar imprevistos, mejorar partes ya terminadas, realizar pruebas, y cualquier cosa que mejore el proyecto en su conjunto.
 
+## Definition of Ready (DoR)
+
+Una historia está preparada para entrar en un Sprint Backlog cuando:
+
+* Tiene un identificador único y estable (`US-XXX`) y una épica asociada (`EP-XXX`).
+* Está relacionada con al menos un objetivo del producto o del proyecto, con trazabilidad entre la necesidad, la historia y sus criterios de aceptación.
+* Identifica al usuario o stakeholder y el valor esperado, con un alcance delimitado y sus principales exclusiones.
+* Define criterios de aceptación claros, observables y verificables, incluyendo casos de error y casos límite cuando correspondan.
+* Tiene prioridad MoSCoW justificada y una estimación consensuada en horas-persona.
+* Identifica su grado de incertidumbre, sus dependencias y los requisitos predecesores necesarios.
+* Recoge los requisitos no funcionales (usabilidad, accesibilidad, seguridad, privacidad) y las restricciones técnicas, organizativas y académicas aplicables.
+* No tiene dudas abiertas que impidan comprenderla, estimarla o planificarla, y tiene documentados sus supuestos y riesgos conocidos.
+
+La lista completa de comprobación se mantiene en `docs/quality/definition-of-ready.md`.
+
+## Definition of Done (DoD)
+
+Una historia está terminada cuando:
+
+* La funcionalidad está implementada conforme a la historia de usuario, respetando la arquitectura y los principios del proyecto.
+* Se han verificado todos sus criterios de aceptación, incluidos los casos de error y las situaciones límite.
+* Se han ejecutado las pruebas necesarias, que cubren el comportamiento esperado y las condiciones de error importantes.
+* El cambio está integrado en la rama o entorno acordado, compila y funciona correctamente, sin regresiones críticas conocidas.
+* Se han comprobado los requisitos no funcionales aplicables: seguridad, privacidad, usabilidad, accesibilidad, dispositivos y rendimiento.
+* La documentación técnica y de usuario está actualizada y se mantiene la trazabilidad necesidad → requisito → historia → implementación → pruebas → validación.
+* El trabajo ha sido revisado según el proceso acordado por el equipo, cumple `constitution.md` y los problemas detectados están resueltos o aceptados.
+* No queda ninguna incidencia ni defecto crítico o bloqueante abierto.
+
+La lista completa de comprobación se mantiene en `docs/quality/definition-of-done.md`.
+
 
 
