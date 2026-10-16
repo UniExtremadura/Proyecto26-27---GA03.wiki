@@ -160,28 +160,13 @@ Mientras que la sección *Planificación de capacidad* y la sección *Coste del 
 | **Reserva no asignada a tareas fijas** | **155,5 h** | **5.337,50 €** |
 
 - **Utilización de la capacidad:** 122 h programadas sobre 277,5 h disponibles (≈ 44 %).
-- **Reserva de contingencia:** 155,5 h para imprevistos, pruebas, correcciones, refactorización y cualquier mejora transversal. Esta reserva se calcula sobre la planificación completa (historias + reuniones), por lo que sustituye a la cifra de 205,5 h de la definición inicial, que solo descontaba las 72 h de historias.
+- **Reserva de contingencia:** 155,5 h para imprevistos, pruebas, correcciones, refactorización y cualquier mejora transversal.
 - **Calendario de ejecución:** inicio el **19 de octubre de 2026** a las 8:00 h y finalización el **20 de noviembre de 2026** a las 17:00 h (**25 días laborables**, 5 sprints de lunes a viernes).
 - **Ausencia de sobreasignación:** todas las asignaciones respetan el máximo semanal de cada miembro (ver sección *Carga por persona y sprint*).
 
 ---
 
-### 11.3 Supuestos de planificación
-
-| Nº | Supuesto | Origen |
-|---|---|---|
-| S-1 | Sprints de 1 semana (lunes a viernes). El primero comienza el lunes 19/10/2026. | Definición del proyecto; calendario de la asignatura |
-| S-2 | La estimación por historia es el **punto medio** de su rango (p. ej. "5-8h" → 6,5 h; "8+h" → 8 h; "-1h" → 0,5 h). La suma por épica reproduce exactamente los totales publicados (19 / 3,5 / 2 / 15,5 / 32 h). | Specs de épicas y cuadro de estimaciones |
-| S-3 | Las estimaciones "8+h" son un **mínimo**, no un techo: US-14, US-15, US-16 y US-17. | Specs de épicas (EP-05) |
-| S-4 | El reparto de horas entre personas es una **propuesta** según el rol y se registra en las notas de cada tarea. Debe ser validado por el equipo. | Propuesta de planificación |
-| S-5 | La reunión semanal (mié 9:30–11:30) se imputa con 2 h por persona contra su capacidad semanal. Es un criterio conservador. | Team charter |
-| S-6 | Las historias **Won't** (US-10 y US-12) se planifican en el último sprint como lo último a abordar. Si el equipo confirma su exclusión, pueden retirarse sin afectar al resto del plan. | MoSCoW (sesión 3) |
-| S-7 | Cada historia ocupa la semana completa de su sprint; no se detalla en qué día se realiza. | Decisión de granularidad |
-| S-8 | No se modelan festivos. | Simplificación |
-
----
-
-### 11.4 Planificación por iteraciones (vista Sprints)
+### 11.3 Planificación por iteraciones (vista Sprints)
 
 El modelo estructurado por Sprints organiza el trabajo por iteración. Cada sprint contiene sus historias (ordenadas por prioridad MoSCoW), la reunión semanal y un hito de **Sprint Review**.
 
@@ -206,7 +191,7 @@ Cada esfuerzo incluye 10 h de reunión semanal (5 personas × 2 h).
 
 ---
 
-### 11.5 Planificación por épicas funcionales (vista Épicas)
+### 11.4 Planificación por épicas funcionales (vista Épicas)
 
 El segundo modelo reorganiza las historias de usuario bajo sus épicas de negocio y extrae las reuniones Scrum a un bloque transversal de gestión.
 
@@ -224,7 +209,7 @@ Los esfuerzos de las épicas coinciden con los de la definición del proyecto (1
 
 ---
 
-### 11.6 Carga por persona y sprint
+### 11.5 Carga por persona y sprint
 
 Horas planificadas (historias + 2 h de reunión semanal) frente a la capacidad semanal de cada miembro.
 
@@ -239,7 +224,7 @@ Horas planificadas (historias + 2 h de reunión semanal) frente a la capacidad s
 
 ---
 
-### 11.7 Dependencias, secuencia e hitos
+### 11.6 Dependencias, secuencia e hitos
 
 Las dependencias de las especificaciones obligan a esta secuencia:
 
@@ -257,7 +242,7 @@ IT-005: US-10 · US-12
 
 ---
 
-### 11.8 Cómo interpretar los porcentajes de los recursos
+### 11.7 Cómo interpretar los porcentajes de los recursos
 
 En ProjectLibre, el porcentaje que aparece junto al nombre de cada persona en una tarea es su **unidad de asignación**: la fracción de su tiempo que dedica a esa tarea mientras dura.
 
@@ -285,7 +270,7 @@ Si se superase ese máximo, ProjectLibre marcaría al recurso en rojo en la hoja
 
 ---
 
-### 11.9 Trazabilidad visual y diagramas de Gantt
+### 11.8 Trazabilidad visual y diagramas de Gantt
 
 A continuación se incluyen las capturas de la planificación extraídas de ProjectLibre.
 
