@@ -70,6 +70,7 @@ Con esto podemos calcular la capacidad y el esfuerzo que se dispone y necesita e
 
 * Capacidad disponible: 277,5h  en conjunto de todos los miembros del equipo para los sprints planificados.
 * Esfuerzo necesario: 72h+ repartidas en los cinco sprints planificados.
+
 Esto significa que se dispone de alrededor de 205,5h para gestionar imprevistos, mejorar partes ya terminadas, realizar pruebas, y cualquier cosa que mejore el proyecto en su conjunto.
 
 
