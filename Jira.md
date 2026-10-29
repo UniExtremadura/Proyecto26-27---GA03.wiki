@@ -77,7 +77,7 @@ Miembro | Rol | Historias asignadas en Jira
 Francisco Javier Borox González | Developer | US-01, US-05, US-06, US-07, US-08, US-10, US-14 (6)
 Lucas Méndez Fernández | Scrum Master | US-02, US-11, US-13, US-15 (4)
 Gonzalo Aparicio Ortiz | Tech Lead | US-04, US-12, US-17 (3)
-Pablo Márquez Hernández (cuenta Emprior EsMuishy) | DevOps / QA | US-03, US-09, US-16 (3)
+Pablo Márquez Hernández| DevOps / QA | US-03, US-09, US-16 (3)
 Pedro Fernández Germán | Product Owner | Sin historias propias; redacta subtareas de análisis y diseño de US-02, US-03, US-09, US-10, US-12, US-13 y US-17
 
 ### 3.4 Carga prevista por persona (ProjectLibre)
