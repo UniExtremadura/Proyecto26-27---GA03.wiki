@@ -101,7 +101,7 @@ Cada historia se descompone en subtareas clasificadas con etiquetas, lo que perm
 
 * **Test:** pruebas funcionales, de carga, de usabilidad y de resiliencia
 
-4. Trazabilidad ProjectLibre ↔ Jira
+## 4. Trazabilidad ProjectLibre ↔ Jira
 
 US | Clave Jira | Épica | Sprint | Prioridad | Responsable | Subtareas | Bloqueada por
 -- | -- | -- | -- | -- | -- | -- | --
